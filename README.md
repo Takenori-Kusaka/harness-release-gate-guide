@@ -3,6 +3,7 @@
 AI コーディングエージェントに渡すスキルや規則を自作している実務者に向けた、根拠つきのスライド資料（88 枚、2026 年 12 月時点）と、手元で動かせる最初の門の一式。
 
 - Web 版（発表者ノートつき）：<https://takenori-kusaka.github.io/harness-release-gate-guide/>
+- Docswell：<https://www.docswell.com/s/takenori_kusaka/KVJGW2-harness-release-gate-guide>
 - スライド（PDF）：[slides/harness-release-gate-guide.pdf](slides/harness-release-gate-guide.pdf)
 - スライド（PowerPoint、発表者ノートつき）：[slides/harness-release-gate-guide.pptx](slides/harness-release-gate-guide.pptx)
 - 最初の門の、動く一式：[examples/first-gate/](examples/first-gate/)

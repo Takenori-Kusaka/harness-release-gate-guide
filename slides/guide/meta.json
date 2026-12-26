@@ -2,7 +2,7 @@
   "//": "スライド(付録)のメタ情報。出力物(pptx・PDF・PNG)の代わりにコミットする。topic / title / slides / parts / source / tokensSha256 / export は meta.mjs が書く。手で書くのは status・canon・license・docswell だけ(references/setup.md)",
   "topic": "guide",
   "title": "スキルを出す前の「出荷の門」",
-  "status": "ready",
+  "status": "published",
   "slides": 88,
   "parts": [
     {
@@ -105,9 +105,9 @@
     "changes": ""
   },
   "docswell": {
-    "url": null,
-    "id": null,
-    "publishedAt": null,
+    "url": "https://www.docswell.com/s/takenori_kusaka/KVJGW2-harness-release-gate-guide",
+    "id": "KVJGW2",
+    "publishedAt": "2026-12-26",
     "replacedAt": null
   },
   "export": {
