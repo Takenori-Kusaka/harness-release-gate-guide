@@ -3,17 +3,17 @@
   "topic": "guide",
   "title": "スキルを出す前の「出荷の門」",
   "status": "ready",
-  "slides": 113,
+  "slides": 88,
   "parts": [
     {
       "file": "deck/p00.mjs",
       "section": "Part 0 この資料の使い方",
-      "slides": 7
+      "slides": 6
     },
     {
       "file": "deck/p01.mjs",
       "section": "Part 1 門の全体像",
-      "slides": 6
+      "slides": 4
     },
     {
       "file": "deck/p02.mjs",
@@ -23,12 +23,12 @@
     {
       "file": "deck/p03.mjs",
       "section": "Part 3 場面と、台本での確かめ",
-      "slides": 11
+      "slides": 9
     },
     {
       "file": "deck/p04.mjs",
       "section": "Part 4 採点の作り方",
-      "slides": 9
+      "slides": 8
     },
     {
       "file": "deck/p05.mjs",
@@ -38,32 +38,32 @@
     {
       "file": "deck/p06.mjs",
       "section": "Part 6 役の分離",
-      "slides": 7
+      "slides": 5
     },
     {
       "file": "deck/p07.mjs",
       "section": "Part 7 採点の読み違い",
-      "slides": 15
+      "slides": 9
     },
     {
       "file": "deck/p08.mjs",
       "section": "Part 8 合格と効果",
-      "slides": 10
+      "slides": 9
     },
     {
       "file": "deck/p09.mjs",
       "section": "Part 9 結果を見た後の変更",
-      "slides": 8
+      "slides": 6
     },
     {
       "file": "deck/p10.mjs",
       "section": "Part 10 期間と費用",
-      "slides": 11
+      "slides": 5
     },
     {
       "file": "deck/p11.mjs",
       "section": "Part 11 ツールの選び方",
-      "slides": 5
+      "slides": 3
     },
     {
       "file": "deck/p12.mjs",
@@ -72,7 +72,7 @@
     }
   ],
   "source": {
-    "sha256": "8ce9566927c1608185c05a249e3e7cc91efbe9d78fdde94a912810e967b05f53",
+    "sha256": "6e53a6e7828718b681b11c6fc092e2f43076c09aab49358b7682f3a0ed02ab10",
     "files": [
       "deck.json",
       "deck/p00.mjs",
