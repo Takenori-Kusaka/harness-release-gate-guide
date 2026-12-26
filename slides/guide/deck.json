@@ -1,0 +1,106 @@
+{
+  "title": "スキルを出す前の「出荷の門」",
+  "subtitle": [
+    "自作のスキルと規則を、出す前に自分で確かめる。",
+    "設計と運用の手引き"
+  ],
+  "subject": "AI コーディングエージェントに渡すスキルと規則を、出す前に自分で合否を確かめる「出荷の門」の設計と運用",
+  "author": {
+    "line": "日下 武紀 ／ Takenori Kusaka",
+    "name": "日下 武紀",
+    "links": []
+  },
+  "footer": "スキルを出す前の「出荷の門」｜2026-12 時点",
+  "refs": [
+    {
+      "key": "case",
+      "label": "実例"
+    },
+    {
+      "key": "doc",
+      "label": "公式・論文"
+    },
+    {
+      "key": "own",
+      "label": "本ガイド"
+    }
+  ],
+  "titleMax": 34,
+  "signature": "harness-release-gate / CHECK-FIRST",
+  "reader": {
+    "knownTerms": [
+      "CLI",
+      "API",
+      "PR",
+      "AI",
+      "README",
+      "CHANGELOG",
+      "QM",
+      "PO",
+      "EOF",
+      "CLAUDE.md",
+      "CLAUDE",
+      "AGENTS.md",
+      "CI"
+    ]
+  },
+  "partStart": 0,
+  "parts": [
+    {
+      "file": "p00",
+      "part": "start"
+    },
+    {
+      "file": "p01",
+      "part": "overview"
+    },
+    {
+      "file": "p02",
+      "part": "table"
+    },
+    {
+      "file": "p03",
+      "part": "control"
+    },
+    {
+      "file": "p04",
+      "part": "grading"
+    },
+    {
+      "file": "p05",
+      "part": "trials"
+    },
+    {
+      "file": "p06",
+      "part": "roles"
+    },
+    {
+      "file": "p07",
+      "part": "misread"
+    },
+    {
+      "file": "p08",
+      "part": "effect"
+    },
+    {
+      "file": "p09",
+      "part": "change"
+    },
+    {
+      "file": "p10",
+      "part": "cost"
+    },
+    {
+      "file": "p11",
+      "part": "tools"
+    },
+    {
+      "file": "p12",
+      "part": "begin"
+    }
+  ],
+  "canonTerms": [
+    "絶対しないこと",
+    "絶対しない"
+  ]
+}

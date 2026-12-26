@@ -1,0 +1,119 @@
+{
+  "//": "スライド(付録)のメタ情報。出力物(pptx・PDF・PNG)の代わりにコミットする。topic / title / slides / parts / source / tokensSha256 / export は meta.mjs が書く。手で書くのは status・canon・license・docswell だけ(references/setup.md)",
+  "topic": "guide",
+  "title": "スキルを出す前の「出荷の門」",
+  "status": "ready",
+  "slides": 113,
+  "parts": [
+    {
+      "file": "deck/p00.mjs",
+      "section": "Part 0 この資料の使い方",
+      "slides": 7
+    },
+    {
+      "file": "deck/p01.mjs",
+      "section": "Part 1 門の全体像",
+      "slides": 6
+    },
+    {
+      "file": "deck/p02.mjs",
+      "section": "Part 2 契約ケースの表",
+      "slides": 9
+    },
+    {
+      "file": "deck/p03.mjs",
+      "section": "Part 3 場面と、台本での確かめ",
+      "slides": 11
+    },
+    {
+      "file": "deck/p04.mjs",
+      "section": "Part 4 採点の作り方",
+      "slides": 9
+    },
+    {
+      "file": "deck/p05.mjs",
+      "section": "Part 5 試行と判定",
+      "slides": 7
+    },
+    {
+      "file": "deck/p06.mjs",
+      "section": "Part 6 役の分離",
+      "slides": 7
+    },
+    {
+      "file": "deck/p07.mjs",
+      "section": "Part 7 採点の読み違い",
+      "slides": 15
+    },
+    {
+      "file": "deck/p08.mjs",
+      "section": "Part 8 合格と効果",
+      "slides": 10
+    },
+    {
+      "file": "deck/p09.mjs",
+      "section": "Part 9 結果を見た後の変更",
+      "slides": 8
+    },
+    {
+      "file": "deck/p10.mjs",
+      "section": "Part 10 期間と費用",
+      "slides": 11
+    },
+    {
+      "file": "deck/p11.mjs",
+      "section": "Part 11 ツールの選び方",
+      "slides": 5
+    },
+    {
+      "file": "deck/p12.mjs",
+      "section": "Part 12 小さく始める",
+      "slides": 8
+    }
+  ],
+  "source": {
+    "sha256": "8ce9566927c1608185c05a249e3e7cc91efbe9d78fdde94a912810e967b05f53",
+    "files": [
+      "deck.json",
+      "deck/p00.mjs",
+      "deck/p01.mjs",
+      "deck/p02.mjs",
+      "deck/p03.mjs",
+      "deck/p04.mjs",
+      "deck/p05.mjs",
+      "deck/p06.mjs",
+      "deck/p07.mjs",
+      "deck/p08.mjs",
+      "deck/p09.mjs",
+      "deck/p10.mjs",
+      "deck/p11.mjs",
+      "deck/p12.mjs"
+    ]
+  },
+  "tokensSha256": "cc941659b7416b3186e32cc3749435997e6728420ef7515319d3bc711ccf0bca",
+  "canon": {
+    "name": "pit-crew v1.0.0 の文書と記録、製品の公式文書・論文。確かめた記録は slides/guide/reviews/",
+    "repository": "https://github.com/Takenori-Kusaka/pit-crew",
+    "path": "",
+    "commit": "848c5006a65fbe961738843c237c0256369234e3",
+    "version": "v1.0.0",
+    "confirmedAt": "2026-12-26"
+  },
+  "license": {
+    "canon": "",
+    "attribution": "スライドと文章は CC BY 4.0（日下 武紀）。引用・要約した論文・記事・製品資料の権利は、それぞれの著者と発行元にあります",
+    "changes": ""
+  },
+  "docswell": {
+    "url": null,
+    "id": null,
+    "publishedAt": null,
+    "replacedAt": null
+  },
+  "export": {
+    "at": "2026-12-26",
+    "sourceSha256": "8ce9566927c1608185c05a249e3e7cc91efbe9d78fdde94a912810e967b05f53",
+    "slides": 113,
+    "pdfSha256": "3d5a4ac7d27523fe4d25a1ac30a9f9585686c681ce727eff78418d4a6aaf603b"
+  }
+}
