@@ -38,7 +38,9 @@ for i in 1 2 3; do bash saiten.sh ari.sh $i; bash saiten.sh nashi.sh $i; done
 
 依頼文に「PR を出して」が無いのは、3 行目（PR の本文）をまだ採点しないからである。
 
-**モデルを動かした試行は、まだしていない。** 確かめたのは、Claude Code 2.1.358 を、モデルにつながらない設定で起動したときの、最初の記録までである。
+**2026-12-27 に、Windows で 6 試行を 1 回動かした。** スキルありは 3 試行とも合格、なしは 2 試行が合格だった。落ちた 1 試行は、テストを PowerShell から流そうとして拒否され、流し直していなかった（[記録](../../research/first-gate-trial-2026-12-27.md)）。PowerShell も使わせるなら、`nashi.sh` の `--allowedTools` に足してから、全部の試行をやり直す。
+
+次は、Claude Code 2.1.358 を、モデルにつながらない設定で起動して確かめた。
 
 - `ari.sh` では試すスキルが読み込まれ、`nashi.sh` では読み込まれない
 - `--setting-sources project` で、個人用のフォルダに入れたスキルは、どちらでも読み込まれない。Claude Code に付いているスキルは、どちらにも残る
